@@ -49,6 +49,9 @@ Transaction Type
 -	Highest number of transactions happened in the month of January followed by August, July and October. Least number of transactions happened in the month of February.
 
 ### Dashboard Screenshots
-![Dashboard 1](Dashboard 1.png)
-![Dashboard 2](Dashboard 2.png)
-![Dashboard 3](Dashboard 3.png)
+![Dashboard 1](Dashboard%201.png)
+![Dashboard 2](Dashboard%202.png)
+![Dashboard 3](Dashboard%203.png)
+
+### Project Details
+This project was independently completed by me, covering data cleaning, statistical analysis, data analysis and data visualization.
