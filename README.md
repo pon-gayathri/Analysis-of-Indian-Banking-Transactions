@@ -1,31 +1,37 @@
 # Analysis-of-Indian-Banking-Transactions
 Cleaned and performed statistical analysis in Python. Performed analysis by writing 12 PostgreSQL queries. Built a 3-page interactive Power BI dashboard with 14 visualizations, 6 cards and 2 slicers and DAX measures. 
+
+# Tools Used
+- Python
+- PostgreSQL
+- Power BI
+
 # Key Insights
 
 ### Account Type
-•	Highest number of customers have savings account. Least number of customers used fixed deposit compared to other accounts.
+-	Highest number of customers have savings account. Least number of customers used fixed deposit compared to other accounts.
 Transaction Type 
-•	Highest number of fraud transactions happened in UPI transactions as well as highest number of non-fraud transactions also happened in UPI transactions.
-•	Highest number of unsuccessful transactions happened in UPI transaction. 
-•	UPI transactions didn’t have gradual increase every year, it fluctuated every year.
-•	UPI, IMPS, NEFT were the most frequently used transaction types for transactions in each merchant category.
-•	More number of  fraud transactions happened in online transaction compared to offline transactions
+-	Highest number of fraud transactions happened in UPI transactions as well as highest number of non-fraud transactions also happened in UPI transactions.
+-	Highest number of unsuccessful transactions happened in UPI transaction. 
+-	UPI transactions didn’t have gradual increase every year, it fluctuated every year.
+-	UPI, IMPS, NEFT were the most frequently used transaction types for transactions in each merchant category.
+-	More number of  fraud transactions happened in online transaction compared to offline transactions
 ### State
-•	Maharashtra ranks first in UPI transactions. Most of the transactions are made through UPI in Maharashtra.
-•	Highest number of fraud transactions through UPI were made in Maharashtra.
-•	The fraud transaction rate is more or less equal in all states.
+-	Maharashtra ranks first in UPI transactions. Most of the transactions are made through UPI in Maharashtra.
+-	Highest number of fraud transactions through UPI were made in Maharashtra.
+-	The fraud transaction rate is more or less equal in all states.
 ### Credit Score and customer classification
-•	Average credit score of all the customers according to this dataset is 600. It indicates moderate creditworthiness.
-•	Most of the customers’ credit score lies between 450 and 750.
-•	According to the customer classification based on specific conditions, 27 customers fall under category “Good”, 205 customers fall under category “Moderate” and only 3 customers fall under category “Bad”. No customers fall under “Very good” and “Very Bad” categories. Most of the customers fall under moderate category compared to others.
+-	Average credit score of all the customers according to this dataset is 600. It indicates moderate creditworthiness.
+-	Most of the customers’ credit score lies between 450 and 750.
+-	According to the customer classification based on specific conditions, 27 customers fall under category “Good”, 205 customers fall under category “Moderate” and only 3 customers fall under category “Bad”. No customers fall under “Very good” and “Very Bad” categories. Most of the customers fall under moderate category compared to others.
 ### Channel
-•	Highest number of transactions were made through Mobile app and least number of transactions were through API.
-•	Transactions through websites have the highest success rate and transactions through Branch have the highest failure rate.
-•	Digital platform involves more number of fraud transactions compared to physical transactions.
+-	Highest number of transactions were made through Mobile app and least number of transactions were through API.
+-	Transactions through websites have the highest success rate and transactions through Branch have the highest failure rate.
+-	Digital platform involves more number of fraud transactions compared to physical transactions.
 
 ### Transactions based on Time
-•	Highest number of  unsuccessful transactions happened at night. Also, Highest number of  successful transactions happened at night.
-•	Highest number of fraud transactions happened in 2021.
-•	Highest number of online transactions as well as offline transactions happened at night. Least number of online transactions as well as offline transactions happened  in the early morning.
-•	Highest number of fraud transactions happened at night. Least number of fraud transactions happened in early morning.
-•	Highest number of transactions happened in the month of January followed by August, July and October. Least number of transactions happened in the month of February.
+-	Highest number of  unsuccessful transactions happened at night. Also, Highest number of  successful transactions happened at night.
+-	Highest number of fraud transactions happened in 2021.
+-	Highest number of online transactions as well as offline transactions happened at night. Least number of online transactions as well as offline transactions happened  in the early morning.
+-	Highest number of fraud transactions happened at night. Least number of fraud transactions happened in early morning.
+-	Highest number of transactions happened in the month of January followed by August, July and October. Least number of transactions happened in the month of February.
