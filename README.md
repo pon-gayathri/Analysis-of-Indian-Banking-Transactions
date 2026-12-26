@@ -1,10 +1,19 @@
 # Analysis-of-Indian-Banking-Transactions
-Cleaned and performed statistical analysis in Python. Performed analysis by writing 12 PostgreSQL queries. Built a 3-page interactive Power BI dashboard with 14 visualizations, 6 cards and 2 slicers and DAX measures. 
+
+# Dataset 
+- Source : Kaggle
+- Rows : 5,50,000
 
 # Tools Used
 - Python
 - PostgreSQL
 - Power BI
+
+# What I Did
+- Cleaned and analyzed a 5,50,000 row dataset : Handled missing values, checked for duplicates and outliers, created new columns, changed data types.
+- Performed statistical analysis(Correlation, Two-Sample T-Test, Anova) to identity patterns in banking transactions.
+- Wrote 12 PostgreSQL queries using joins, window functions, CASE Statements.
+- Built a 3-page interactive Power BI dashboards with 14 visualizations, cards and slicers.
 
 # Key Insights
 
