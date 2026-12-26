@@ -48,9 +48,14 @@ Transaction Type
 -	Highest number of fraud transactions happened at night. Least number of fraud transactions happened in early morning.
 -	Highest number of transactions happened in the month of January followed by August, July and October. Least number of transactions happened in the month of February.
 
-### Dashboard Screenshots
+## Dashboard Screenshots
+### Page 1
 ![Dashboard 1](Dashboard%201.png)
+
+### Page 2
 ![Dashboard 2](Dashboard%202.png)
+
+### Page 3
 ![Dashboard 3](Dashboard%203.png)
 
 ### Project Details
