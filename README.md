@@ -1,24 +1,24 @@
 # Analysis-of-Indian-Banking-Transactions
 
-# Project Overview
+## Project Overview
 Analysis of Indian Banking Transactions using Python, PostgreSQL and Power BI
 
-# Dataset 
+## Dataset 
 - Source : Kaggle
 - Rows : 5,50,000
 
-# Tools Used
+## Tools Used
 - Python
 - PostgreSQL
 - Power BI
 
-# What I Did
+## What I Did
 - Cleaned and analyzed a 5,50,000 row dataset - Handled missing values, checked for duplicates and outliers, created new columns, changed data types.
 - Performed statistical analysis(Correlation, Two-Sample T-Test, Anova, Probability, Descriptive Statistics) to identity patterns in banking transactions.
 - Wrote 12 PostgreSQL queries using joins, window functions, subqueries, CASE Statements.
 - Built a 3-page interactive Power BI dashboard with 14 visualizations, 6 cards, 2 slicers and DAX measures.
 
-# Key Insights
+## Key Insights
 
 ### Account Type
 -	Highest number of customers have savings account. Least number of customers used fixed deposit compared to other accounts.
