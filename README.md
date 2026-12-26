@@ -47,3 +47,8 @@ Transaction Type
 -	Highest number of online transactions as well as offline transactions happened at night. Least number of online transactions as well as offline transactions happened  in the early morning.
 -	Highest number of fraud transactions happened at night. Least number of fraud transactions happened in early morning.
 -	Highest number of transactions happened in the month of January followed by August, July and October. Least number of transactions happened in the month of February.
+
+### Dashboard Screenshots
+![Dashboard 1](Dashboard 1.png)
+![Dashboard 2](Dashboard 2.png)
+![Dashboard 3](Dashboard 3.png)
